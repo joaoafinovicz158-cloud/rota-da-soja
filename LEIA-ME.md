@@ -49,7 +49,7 @@ Quando você trocar `index.html` ou `sw.js`, abra `sw.js` e aumente a versão na
 ## Fontes e premissas
 
 - Preço: Indicador da Soja Cepea/Esalq – Paranaguá. Cite a fonte ao divulgar.
-- Frete de mercado: parte fixa + valor por km ajustados às rotas Toledo, Campo Mourão, Cascavel e Ponta Grossa → Paranaguá do Boletim Logístico da Conab (fretes de ago/2026).
+- Frete de mercado: parte fixa + valor por km ajustados às rotas Toledo, Campo Mourão, Cascavel e Ponta Grossa → Paranaguá do Boletim Logístico da Conab (fretes de out/2026, Boletim Logístico de novembro/2026).
 - Piso: preço mínimo da ANTT para granel sólido, 7 eixos (Portaria SUROC nº 22/2026), dividido por 37 t de carga.
 - Ferrovia 30% mais barata por km (Coopavel, 2021). Transbordo não incluído.
 - Emissões: 0,119 kg CO₂/t·km no caminhão e 0,035 no trem (PBMC, 2013, via ESALQ-LOG).

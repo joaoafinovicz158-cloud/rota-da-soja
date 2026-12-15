@@ -1,14 +1,14 @@
 {
-  "fixo": 24.41,
-  "por_km": 0.3059,
-  "mes": "2026-08",
-  "referencia": "Ajustado às rotas do Paraná do Boletim Logístico da Conab (fretes de ago/2026)",
-  "fonte": "Conab, Boletim Logístico setembro/2026, Tabela 8 (Paraná)",
+  "fixo": 32.53,
+  "por_km": 0.2920,
+  "mes": "2026-10",
+  "referencia": "Ajustado às rotas do Paraná do Boletim Logístico da Conab (fretes de out/2026)",
+  "fonte": "Conab, Boletim Logístico novembro/2026, Tabela 11 (Paraná)",
   "rotas": [
-    { "origem": "Toledo", "km": 640, "rs_t": 210.00 },
-    { "origem": "Campo Mourão", "km": 554, "rs_t": 205.00 },
-    { "origem": "Cascavel", "km": 602, "rs_t": 210.00 },
-    { "origem": "Ponta Grossa", "km": 214, "rs_t": 87.50 }
+    { "origem": "Toledo", "km": 640, "rs_t": 207.00 },
+    { "origem": "Campo Mourão", "km": 554, "rs_t": 225.00 },
+    { "origem": "Cascavel", "km": 602, "rs_t": 195.00 },
+    { "origem": "Ponta Grossa", "km": 214, "rs_t": 90.00 }
   ],
   "antt": {
     "norma": "Portaria SUROC nº 22/2026",
